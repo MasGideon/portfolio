@@ -12,9 +12,9 @@
             --text-main: #111;
             --text-muted: #555;
             --spacing-xs: 2px;
-            --spacing-sm: 4px;
-            --spacing-md: 10px;
-            --spacing-lg: 16px;
+            --spacing-sm: 3px;
+            --spacing-md: 7px;
+            --spacing-lg: 10px;
         }
 
         @page {
@@ -32,7 +32,7 @@
 
         body {
             font-family: 'Times New Roman', Times, serif;
-            line-height: 1.25;
+            line-height: 1.2;
             color: var(--text-main);
             background: #f4f4f4;
             display: flex;
@@ -46,9 +46,10 @@
             background: #fff;
             width: 210mm;
             height: 297mm;
-            padding: 15mm;
+            padding: 12mm 14mm;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
             position: relative;
+            overflow: hidden;
         }
 
         .resume::after {
@@ -63,19 +64,23 @@
         }
 
         @media print {
-            body {
+            html, body {
                 background: none;
                 padding: 0;
                 margin: 0;
                 width: 210mm;
                 height: 297mm;
+                overflow: hidden;
             }
             .resume {
                 box-shadow: none;
                 width: 210mm;
                 height: 297mm;
-                padding: 15mm;
+                padding: 12mm 14mm;
                 margin: 0;
+                overflow: hidden;
+                break-inside: avoid;
+                page-break-after: avoid;
             }
         }
 
@@ -85,7 +90,7 @@
         }
 
         h1 {
-            font-size: 22pt;
+            font-size: 20pt;
             font-weight: 700;
             margin-bottom: var(--spacing-xs);
             text-transform: uppercase;
@@ -95,8 +100,8 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 12px;
-            font-size: 9pt;
+            gap: 10px;
+            font-size: 8.5pt;
             color: var(--text-muted);
         }
 
@@ -120,7 +125,7 @@
         }
 
         h2 {
-            font-size: 10.5pt;
+            font-size: 10pt;
             font-weight: 700;
             text-transform: uppercase;
             border-bottom: 1px solid #eee;
@@ -131,17 +136,17 @@
         }
 
         .summary {
-            font-size: 9.5pt;
+            font-size: 9pt;
             text-align: justify;
             color: var(--secondary);
         }
 
         .skills-container {
-            font-size: 9.5pt;
+            font-size: 9pt;
         }
 
         .skill-group {
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
 
         .skill-group b {
@@ -152,7 +157,7 @@
         }
 
         .experience-item, .project-item, .education-item {
-            margin-bottom: 6px;
+            margin-bottom: 4px;
         }
 
         .item-header {
@@ -164,32 +169,32 @@
 
         .title {
             font-weight: 700;
-            font-size: 10.5pt;
+            font-size: 9.8pt;
         }
 
         .company, .university {
             font-weight: 600;
             font-style: normal;
-            font-size: 10pt;
+            font-size: 9.2pt;
             color: var(--text-muted);
         }
 
         .date {
-            font-size: 9pt;
+            font-size: 8.5pt;
             color: var(--text-muted);
             font-weight: 500;
         }
 
         ul {
             list-style: none;
-            margin-top: 2px;
+            margin-top: 1px;
         }
 
         li {
-            font-size: 9.5pt;
+            font-size: 9pt;
             position: relative;
-            padding-left: 12px;
-            margin-bottom: 2px;
+            padding-left: 11px;
+            margin-bottom: 1.5px;
             text-align: justify;
             color: var(--secondary);
         }
@@ -207,18 +212,18 @@
         }
 
         .education-item p {
-            font-size: 9.5pt;
-            margin-top: 2px;
+            font-size: 9pt;
+            margin-top: 1px;
         }
 
         .certifications-list {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 3px;
+            gap: 2px;
         }
 
         .cert-item {
-            font-size: 9.5pt;
+            font-size: 9pt;
             color: var(--secondary);
         }
         
